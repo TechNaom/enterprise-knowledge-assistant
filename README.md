@@ -1,4 +1,4 @@
-# 📚 Enterprise Knowledge Assistant — Advanced RAG
+# <img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/book-open.svg" width="24" height="24" align="center" alt=""> Enterprise Knowledge Assistant — Advanced RAG
 
 An **Employee Knowledge Assistant** that answers questions about a company's
 private documents (HR policies, IT security, travel, benefits, code of conduct,
@@ -16,7 +16,7 @@ chat interface — all runnable locally.
 
 ---
 
-## ✨ Key Features
+## <img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/sparkles.svg" width="24" height="24" align="center" alt=""> Key Features
 
 | Requirement | Implementation |
 |---|---|
@@ -32,7 +32,7 @@ chat interface — all runnable locally.
 
 ---
 
-## 🏗️ Architecture
+## <img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/building-2.svg" width="24" height="24" align="center" alt=""> Architecture
 
 ```
                  ┌───────────────────────── Ingestion (offline) ─────────────────────────┐
@@ -67,7 +67,7 @@ chat interface — all runnable locally.
 
 ---
 
-## 📁 Project Structure
+## <img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/folder.svg" width="24" height="24" align="center" alt=""> Project Structure
 
 ```
 enterprise-knowledge-assistant/
@@ -98,7 +98,7 @@ enterprise-knowledge-assistant/
 
 ---
 
-## 🚀 Setup & Run
+## <img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/rocket.svg" width="24" height="24" align="center" alt=""> Setup & Run
 
 ### Prerequisites
 - **Python 3.11+**
@@ -156,7 +156,7 @@ python ask.py                        # interactive, remembers the conversation
 
 ---
 
-## ✅ Testing
+## <img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/circle-check.svg" width="24" height="24" align="center" alt=""> Testing
 
 The suite runs **fully offline** against a deterministic `FakeProvider`
 (bag-of-words embeddings + prompt-aware canned responses in
@@ -173,7 +173,7 @@ memory, golden-set retrieval regressions, and a latency check.
 
 ---
 
-## 🌐 Live Deployment (Streamlit Community Cloud)
+## <img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/globe.svg" width="24" height="24" align="center" alt=""> Live Deployment (Streamlit Community Cloud)
 
 The app deploys as a public URL using the **Gemini** backend (a hosted host has
 no local Ollama):
@@ -190,7 +190,7 @@ no local Ollama):
 
 ---
 
-## 🔧 Configuration Reference
+## <img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/wrench.svg" width="24" height="24" align="center" alt=""> Configuration Reference
 
 | Variable | Default | Description |
 |---|---|---|
@@ -207,9 +207,9 @@ no local Ollama):
 
 ---
 
-## 🛠️ Tech Stack
+## <img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/wrench.svg" width="24" height="24" align="center" alt=""> Tech Stack
 **Python · RAG · ChromaDB (vector DB) · BM25 · Reciprocal Rank Fusion · MMR ·
 Ollama (llama3.2, nomic-embed-text) · Google Gemini · Streamlit · pypdf**
 
-## 📄 License
+## <img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/file-text.svg" width="24" height="24" align="center" alt=""> License
 MIT — see [LICENSE](LICENSE).
