@@ -1,3 +1,8 @@
+<a href="https://github.com/TechNaom"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/brand/logo-dark.svg">
+  <img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/brand/logo-light.svg" alt="TechNaom AI R&amp;D Lab" height="44">
+</picture></a>
+
 # <img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/book-open.svg" width="24" height="24" align="center" alt=""> Enterprise Knowledge Assistant — Advanced RAG
 
 An **Employee Knowledge Assistant** that answers questions about a company's
